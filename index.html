@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aïda FAYE — Ingénieure industrialisation & méthodes · Aéronautique et spatial</title>
+<meta name="description" content="Aïda FAYE, élève-ingénieure ISAE-ENSMA en alternance chez Airbus. Mécanique, matériaux, essais et industrialisation. Disponible en septembre 2027 pour une thèse CIFRE ou un CDI.">
+<meta property="og:title" content="Aïda FAYE — Ingénieure industrialisation & méthodes · Aéronautique et spatial">
+<meta property="og:description" content="Aéronautique et spatial · Thèse CIFRE ou CDI · Septembre 2027">
+<meta property="og:image" content="assets/photo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236d3fd1'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3EAF%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --violet:#6d3fd1; --violet-dark:#4b2a96; --violet-soft:#f1ecfb;
+    --ink:#1d1b26; --muted:#5d5a6b; --line:#e4e0ee; --bg:#fbfaff; --card:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+  html[data-lang="fr"] [lang="en"], html[data-lang="en"] [lang="fr"]{display:none !important}
+  a{color:var(--violet-dark)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+  /* Barre de navigation */
+  nav{position:sticky;top:0;z-index:10;background:rgba(251,250,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+  .brand{font-weight:700;text-decoration:none;color:var(--ink);letter-spacing:.2px}
+  .links{display:flex;gap:22px;align-items:center}
+  .links a{text-decoration:none;color:var(--muted);font-size:15px}
+  .links a:hover{color:var(--violet)}
+  .lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px;display:flex;gap:2px}
+  .lang button{border:0;background:transparent;font:inherit;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;cursor:pointer;color:var(--muted)}
+  .lang button[aria-pressed="true"]{background:var(--violet);color:#fff}
+
+  /* En-tête */
+  header.hero{background:linear-gradient(135deg,var(--violet-dark),var(--violet) 60%,#8c63e6);color:#fff;padding:72px 0 64px}
+  .hero .wrap{display:grid;grid-template-columns:180px 1fr;gap:40px;align-items:center}
+  .photo{width:180px;height:180px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.85);box-shadow:0 10px 30px rgba(0,0,0,.25);background:#fff}
+  .hero h1{margin:0 0 4px;font-size:44px;line-height:1.1;letter-spacing:-.5px}
+  .hero .role{font-size:22px;font-weight:600;margin:0}
+  .hero .sector{opacity:.85;margin:2px 0 18px}
+  .badge{display:inline-block;background:#fff;color:var(--violet-dark);font-weight:700;border-radius:999px;padding:8px 16px;font-size:15px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+  .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;border-radius:10px;padding:11px 18px;font-size:15px}
+  .btn.primary{background:#fff;color:var(--violet-dark)}
+  .btn.ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+  .btn:hover{transform:translateY(-1px)}
+
+  /* Sections */
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:26px;margin:0 0 24px;color:var(--violet-dark);display:flex;align-items:center;gap:12px}
+  h2::after{content:"";flex:1;height:2px;background:var(--line)}
+  .lead{font-size:19px;color:#2d2a38;max-width:820px;margin:0}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .fact b{display:block;font-size:26px;color:var(--violet)}
+  .fact span{color:var(--muted);font-size:14px}
+
+  /* Expériences */
+  .timeline{display:grid;gap:18px}
+  .item{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--violet);border-radius:var(--radius);padding:22px 24px}
+  .item .top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .item h3{margin:0;font-size:19px}
+  .item .org{color:var(--muted);margin:2px 0 10px;font-size:15px}
+  .date{color:var(--violet);font-weight:700;font-size:14px;white-space:nowrap}
+  .item ul{margin:0;padding-left:20px}
+  .item li{margin:4px 0}
+  .tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;background:var(--violet-soft);color:var(--violet-dark);border-radius:6px;padding:2px 8px;margin-bottom:8px}
+  .small{color:var(--muted);font-size:15px;margin-top:14px}
+
+  /* Compétences */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .card h3{margin:0 0 12px;font-size:17px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:var(--violet-soft);color:var(--violet-dark);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600}
+  .langs{list-style:none;margin:0;padding:0}
+  .langs li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line)}
+  .langs li:last-child{border:0}
+  .langs em{color:var(--muted);font-style:normal}
+
+  /* Contact */
+  #contact{border-bottom:0;text-align:center}
+  #contact h2::after{display:none}
+  #contact h2{justify-content:center}
+  #contact .cta{justify-content:center}
+  #contact .btn.primary{background:var(--violet);color:#fff}
+  #contact .btn.ghost{border-color:var(--violet);color:var(--violet-dark)}
+  footer{text-align:center;color:var(--muted);font-size:14px;padding:28px 0 40px}
+
+  @media (max-width:820px){
+    .links a{display:none}
+    .hero .wrap{grid-template-columns:1fr;text-align:center;justify-items:center}
+    .hero h1{font-size:34px}
+    .cta{justify-content:center}
+    .facts{grid-template-columns:repeat(2,1fr)}
+    .grid3{grid-template-columns:1fr}
+  }
+  @media print{nav,.cta,.lang{display:none}header.hero{background:none;color:var(--ink)}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navigation principale">
+  <div class="wrap">
+    <a class="brand" href="#top">Aïda FAYE</a>
+    <div class="links">
+      <a href="#profil"><span lang="fr">Profil</span><span lang="en">About</span></a>
+      <a href="#experiences"><span lang="fr">Expériences</span><span lang="en">Experience</span></a>
+      <a href="#competences"><span lang="fr">Compétences</span><span lang="en">Skills</span></a>
+      <a href="#formation"><span lang="fr">Formation</span><span lang="en">Education</span></a>
+      <a href="#contact">Contact</a>
+      <div class="lang" role="group" aria-label="Langue / Language">
+        <button type="button" data-set="fr" aria-pressed="true">FR</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <img class="photo" src="assets/photo.jpg" alt="Portrait d'Aïda FAYE">
+    <div>
+      <h1>Aïda FAYE</h1>
+      <p class="role"><span lang="fr">Ingénieure industrialisation &amp; méthodes</span><span lang="en">Manufacturing &amp; Methods Engineer</span></p>
+      <p class="sector"><span lang="fr">Aéronautique et spatial · Mécanique &amp; matériaux · ISAE-ENSMA · Airbus</span><span lang="en">Aerospace · Mechanics &amp; materials · ISAE-ENSMA · Airbus</span></p>
+      <span class="badge"><span lang="fr">Disponible en septembre 2027 · Thèse CIFRE ou CDI</span><span lang="en">Available September 2027 · Industrial PhD (CIFRE) or permanent position</span></span>
+      <div class="cta">
+        <a class="btn primary" href="assets/Aida_FAYE_CV.pdf" download><span lang="fr">⬇ Télécharger mon CV (PDF)</span><span lang="en">⬇ Download my CV (PDF, in French)</span></a>
+        <a class="btn ghost" href="#contact"><span lang="fr">Me contacter</span><span lang="en">Get in touch</span></a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="profil">
+  <div class="wrap">
+    <h2><span lang="fr">Profil</span><span lang="en">About me</span></h2>
+    <p class="lead" lang="fr">Élève-ingénieure à l'ISAE-ENSMA dans la formation « Industrialisation et méthodes pour l'aéronautique et l'espace », en alternance chez Airbus, j'ai acquis en quatre ans d'alternance une double compétence en <strong>essais et métrologie</strong> et en <strong>industrialisation</strong>. Mon stage de recherche à l'ÉTS de Montréal sur les contraintes résiduelles dans l'Inconel 718 a confirmé mon goût pour la recherche en mécanique des matériaux. Rigoureuse et curieuse, je souhaite rejoindre en septembre 2027 une équipe du secteur aérospatial, dans le cadre d'une <strong>thèse CIFRE</strong> ou d'un <strong>CDI</strong>.</p>
+    <p class="lead" lang="en">Engineering student at ISAE-ENSMA in the “Industrialisation and Methods for Aeronautics and Space” programme, on a work-study contract at Airbus, I have built over four years in industry a dual expertise in <strong>testing and metrology</strong> and in <strong>manufacturing engineering</strong>. My research internship at ÉTS Montréal on residual stresses in Inconel 718 confirmed my interest in materials and mechanics research. Rigorous and curious, I am looking to join an aerospace team in September 2027, either through an <strong>industrial PhD (CIFRE)</strong> or a <strong>permanent position</strong>.</p>
+    <div class="facts">
+      <div class="fact"><b>4 <span lang="fr">ans</span><span lang="en">yrs</span></b><span lang="fr">d'alternance en industrie</span><span lang="en">of work-study in industry</span></div>
+      <div class="fact"><b>Airbus</b><span lang="fr">Cabine A350, Toulouse</span><span lang="en">A350 cabin, Toulouse</span></div>
+      <div class="fact"><b>ÉTS</b><span lang="fr">Stage de recherche, Montréal</span><span lang="en">Research internship, Montréal</span></div>
+      <div class="fact"><b>CTI</b><span lang="fr">Élève-experte</span><span lang="en">Student expert</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="experiences">
+  <div class="wrap">
+    <h2><span lang="fr">Expériences</span><span lang="en">Experience</span></h2>
+    <div class="timeline">
+      <article class="item">
+        <span class="tag"><span lang="fr">Recherche</span><span lang="en">Research</span></span>
+        <div class="top"><h3><span lang="fr">Stage de recherche</span><span lang="en">Research intern</span></h3><span class="date"><span lang="fr">Juin – août 2026</span><span lang="en">Jun – Aug 2026</span></span></div>
+        <p class="org"><span lang="fr">École de technologie supérieure (ÉTS), Montréal, Canada</span><span lang="en">École de technologie supérieure (ÉTS), Montréal, Canada</span></p>
+        <ul lang="fr">
+          <li>Analyse des contraintes résiduelles induites par l'électroérosion à fil (WEDM) sur l'Inconel 718</li>
+          <li>Exploitation de données expérimentales et de prédictions de contraintes résiduelles (encadrants : Yasser Zedan, Philippe Bocher)</li>
+        </ul>
+        <ul lang="en">
+          <li>Analysis of residual stresses induced by wire electrical discharge machining (WEDM) in Inconel 718</li>
+          <li>Processing of experimental data and residual stress predictions (supervisors: Yasser Zedan, Philippe Bocher)</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <span class="tag"><span lang="fr">Alternance</span><span lang="en">Work-study</span></span>
+        <div class="top"><h3><span lang="fr">Alternante ingénieure industrialisation — Cabine A350</span><span lang="en">Manufacturing Engineer (work-study) — A350 cabin</span></h3><span class="date"><span lang="fr">Depuis sept. 2024</span><span lang="en">Since Sep 2024</span></span></div>
+        <p class="org">Airbus Operations SAS, Toulouse</p>
+        <ul lang="fr">
+          <li>Conception 3D sous CATIA d'une maquette d'avion en bois fabriquée en taille réelle</li>
+          <li>Création et mise à jour de documents process Airbus</li>
+          <li>Projet DMAIC : amélioration du process d'installation des lavatories (industrialisation cabine), en cours</li>
+        </ul>
+        <ul lang="en">
+          <li>3D design in CATIA of a full-scale wooden aircraft mock-up</li>
+          <li>Creation and update of Airbus process documentation</li>
+          <li>DMAIC project: improving the lavatory installation process (cabin industrialisation), ongoing</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <span class="tag"><span lang="fr">Alternance</span><span lang="en">Work-study</span></span>
+        <div class="top"><h3><span lang="fr">Alternante technicienne, laboratoire métrologie et essais</span><span lang="en">Test &amp; Metrology Lab Technician (work-study)</span></h3><span class="date"><span lang="fr">Sept. 2022 – août 2024</span><span lang="en">Sep 2022 – Aug 2024</span></span></div>
+        <p class="org">C&amp;K Components, Dijon</p>
+        <ul lang="fr">
+          <li>Essais de validation sur produits finis : endurance/fatigue, électriques (résistance de contact, tension), brouillard salin, climatiques (étuve chaud/froid)</li>
+          <li>Mesure tridimensionnelle (machines KEYENCE et WERTH) et étalonnage des équipements</li>
+          <li>Mise en place de la maintenance préventive sur un parc de bancs d'endurance</li>
+          <li>Achats d'équipements : consultation et suivi des fournisseurs</li>
+        </ul>
+        <ul lang="en">
+          <li>Validation testing of finished products: endurance/fatigue, electrical (contact resistance, voltage), salt spray, climatic (hot/cold chambers)</li>
+          <li>3D measurement (KEYENCE and WERTH machines) and equipment calibration</li>
+          <li>Set up preventive maintenance for a fleet of endurance test benches</li>
+          <li>Equipment purchasing: supplier consultation and follow-up</li>
+        </ul>
+      </article>
+    </div>
+    <p class="small"><span lang="fr">Emplois saisonniers (hôtellerie, restauration, entretien), 2021 – 2022.</span><span lang="en">Seasonal jobs (hospitality, catering, maintenance), 2021 – 2022.</span></p>
+  </div>
+</section>
+
+<section id="competences">
+  <div class="wrap">
+    <h2><span lang="fr">Compétences</span><span lang="en">Skills</span></h2>
+    <div class="grid3">
+      <div class="card">
+        <h3><span lang="fr">Compétences clés</span><span lang="en">Core skills</span></h3>
+        <div class="chips" lang="fr">
+          <span class="chip">Industrialisation</span><span class="chip">Amélioration continue · DMAIC</span><span class="chip">Essais et validation produit</span><span class="chip">Métrologie 3D</span><span class="chip">Maintenance préventive</span><span class="chip">Gestion de projet</span><span class="chip">Relation fournisseurs</span>
+        </div>
+        <div class="chips" lang="en">
+          <span class="chip">Industrialisation</span><span class="chip">Continuous improvement · DMAIC</span><span class="chip">Product testing &amp; validation</span><span class="chip">3D metrology</span><span class="chip">Preventive maintenance</span><span class="chip">Project management</span><span class="chip">Supplier relations</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3><span lang="fr">Logiciels</span><span lang="en">Software</span></h3>
+        <div class="chips">
+          <span class="chip">CATIA</span><span class="chip">CREO</span><span class="chip">SolidWorks</span><span class="chip">Ultimaker Cura</span><span class="chip">Flexim</span><span class="chip">Maxima</span><span class="chip">3D Jump</span><span class="chip">Pack Office</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3><span lang="fr">Langues</span><span lang="en">Languages</span></h3>
+        <ul class="langs" lang="fr">
+          <li>Français <em>C2</em></li><li>Wolof <em>Langue maternelle</em></li><li>Anglais <em>B2 · TOEIC 880</em></li><li>Espagnol <em>B1</em></li>
+        </ul>
+        <ul class="langs" lang="en">
+          <li>French <em>C2</em></li><li>Wolof <em>Native</em></li><li>English <em>B2 · TOEIC 880</em></li><li>Spanish <em>B1</em></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="formation">
+  <div class="wrap">
+    <h2><span lang="fr">Formation</span><span lang="en">Education</span></h2>
+    <div class="timeline">
+      <article class="item">
+        <div class="top"><h3><span lang="fr">Diplôme d'ingénieur — Industrialisation et méthodes pour l'aéronautique et l'espace, en alternance</span><span lang="en">Master's-level Engineering Degree — Industrialisation and Methods for Aeronautics and Space (work-study)</span></h3><span class="date">2024 – 2027</span></div>
+        <p class="org">ISAE-ENSMA, Chasseneuil-du-Poitou</p>
+      </article>
+      <article class="item">
+        <div class="top"><h3><span lang="fr">BUT Génie mécanique et productique</span><span lang="en">Bachelor of Technology in Mechanical &amp; Production Engineering</span></h3><span class="date">2021 – 2024</span></div>
+        <p class="org"><span lang="fr">IUT Dijon-Auxerre, Université de Bourgogne</span><span lang="en">IUT Dijon-Auxerre, University of Burgundy</span></p>
+        <ul lang="fr"><li>Projets : conception et paramétrage d'une famille de convoyeurs (CREO) ; conception et fabrication d'une mini voiture de course</li></ul>
+        <ul lang="en"><li>Projects: design and parametrisation of a conveyor product family (CREO); design and build of a mini race car</li></ul>
+      </article>
+      <article class="item">
+        <div class="top"><h3><span lang="fr">Baccalauréat scientifique, mention Bien</span><span lang="en">Scientific Baccalaureate, with honours</span></h3><span class="date">2021</span></div>
+        <p class="org"><span lang="fr">Lycée scientifique d'excellence de Diourbel, Sénégal</span><span lang="en">Lycée scientifique d'excellence de Diourbel, Senegal</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="engagements">
+  <div class="wrap">
+    <h2><span lang="fr">Engagements</span><span lang="en">Involvement</span></h2>
+    <div class="grid3">
+      <div class="card">
+        <h3><span lang="fr">Élève-experte, CTI</span><span lang="en">Student expert, CTI</span></h3>
+        <p class="small" style="margin:0"><span lang="fr">Mandat 2026 – 2028 · Commission des titres d'ingénieur. Participation aux audits d'écoles d'ingénieurs aux côtés des experts de la commission.</span><span lang="en">Term 2026 – 2028 · French Engineering Accreditation Commission. Taking part in engineering school audits alongside the commission's experts.</span></p>
+      </div>
+      <div class="card">
+        <h3><span lang="fr">Les Élites Sénégalaises</span><span lang="en">Les Élites Sénégalaises</span></h3>
+        <p class="small" style="margin:0"><span lang="fr">Membre active de l'association.</span><span lang="en">Active member of the association.</span></p>
+      </div>
+      <div class="card">
+        <h3><span lang="fr">Commission solidarité</span><span lang="en">Solidarity committee</span></h3>
+        <p class="small" style="margin:0"><span lang="fr">Chargée de la commission solidarité, lycée scientifique de Diourbel (2018 – 2020).</span><span lang="en">Head of the solidarity committee, Diourbel science high school (2018 – 2020).</span></p>
+      </div>
+    </div>
+    <p class="small"><span lang="fr">Centres d'intérêt : athlétisme (5 ans), basket, musculation, lecture, cinéma.</span><span lang="en">Interests: athletics (5 years), basketball, strength training, reading, cinema.</span></p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lead" style="margin:0 auto 8px"><span lang="fr">Une thèse CIFRE ou un poste à me proposer pour septembre 2027 ? Écrivez-moi.</span><span lang="en">Have an industrial PhD or a position for September 2027? Let's talk.</span></p>
+    <p class="small" style="margin-top:0"><span lang="fr">Mobile partout en France.</span><span lang="en">Open to relocation anywhere in France.</span></p>
+    <div class="cta">
+      <a class="btn primary" id="mail" href="#">✉ Email</a>
+      <a class="btn ghost" id="linkedin" href="https://www.linkedin.com/in/a%C3%AFda-faye1/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="assets/Aida_FAYE_CV.pdf" download><span lang="fr">CV (PDF)</span><span lang="en">CV (PDF)</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Aïda FAYE</footer>
+
+<script>
+  // Langue : FR / EN, mémorisée dans le navigateur
+  const root = document.documentElement;
+  function setLang(l){
+    root.dataset.lang = l; root.lang = l;
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.set === l));
+    try{ localStorage.setItem('lang', l); }catch(e){}
+  }
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+  let saved = null; try{ saved = localStorage.getItem('lang'); }catch(e){}
+  setLang(saved || ((navigator.language || 'fr').startsWith('fr') ? 'fr' : 'en'));
+
+  // Email assemblé par le script pour limiter la collecte par les robots
+  const u = 'aidafaye0', d = 'gmail.com';
+  const mail = document.getElementById('mail');
+  mail.href = 'mailto:' + u + '@' + d;
+  mail.textContent = '✉ ' + u + '@' + d;
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
